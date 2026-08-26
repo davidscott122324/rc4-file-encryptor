@@ -13,3 +13,6 @@ RC4 stream cipher implementation for file encryption and decryption.
 ### Encrypt
 ```bash
 python3 rc4_encryptor.py
+### Decrypt
+```bash
+python3 rc4_decryptor.py
