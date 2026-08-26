@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+dist/
+build/
+*.egg-info/
+
+# Files we don't want to track
+file.txt
+test.txt
+*.log
+.DS_Store
+*.swp
+*.swo
+*.bak
+
+# IDE
+.vscode/
+.idea/
+*.iml
