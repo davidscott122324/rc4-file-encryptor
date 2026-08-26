@@ -19,5 +19,5 @@ python3 rc4_encryptor.py
 ### Decrypt
 
 ```bash
-python3 rc4_decryptor.py --key "YourSecretKey" --superkey "YourSuperKey"
+python3 rc4_decryptor.py
 ```
