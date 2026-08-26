@@ -11,8 +11,13 @@ RC4 stream cipher implementation for file encryption and decryption.
 ## Usage
 
 ### Encrypt
+
 ```bash
 python3 rc4_encryptor.py
-### Decrypt with Keys
+```
 
+### Decrypt
+
+```bash
 python3 rc4_decryptor.py --key "YourSecretKey" --superkey "YourSuperKey"
+```
